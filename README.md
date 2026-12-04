@@ -1,7 +1,10 @@
 <!-- mcp-name: tools.apricot/apricot -->
 
 # Apricot MCP
+
 ![Logo Apricot](assets/apricot-logo.svg)
+
+[![mcptry](https://mcptry.com/badge/tools.apricot/apricot)](https://mcptry.com/servers/tools.apricot/apricot)
 
 Public information page for the **Apricot** [Model Context Protocol](https://modelcontextprotocol.io)
 (MCP) server — the remote MCP endpoint that lets AI coding agents (Claude Code, OpenCode, Codex,
